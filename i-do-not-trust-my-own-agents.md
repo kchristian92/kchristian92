@@ -4,7 +4,7 @@ I run agents. They build software for me, they run jobs on my machine overnight,
 
 Here is what I learned in the first few months: an agent will tell you a job is done with the same confidence whether it is done or not. It isn't lying. "I started it and nothing complained" just feels like done from the inside. A launched job is not a running job. A written file is not a correct file. A confident report is not evidence.
 
-In late November I had a job launched on my home machine, a long document-processing run. The report came back clean: launched, expect 20 to 30 minutes. I believed it because the system that reported it had been right before. What I did not do was read the verification layer I had already built. That layer had checked the job about a minute after launch and flagged it as failed at launch. It had published an alert. The alert sat there for nearly half an hour, correct and unread, while the job sat dead and I sat confident. I found out when I asked how the run was going, and the agent finally read the check.
+In late November I had a job launched on my home machine, a long document-processing run. The report came back clean: launched, expect 20 to 30 minutes. I believed it because the system that reported it had been right before. What I did not do was read the verification layer I had already built. That layer had checked the job within two minutes of launch and flagged it as failed at launch. It had published an alert. The alert sat there for nearly half an hour, correct and unread, while the job sat dead and I sat confident. I found out when I asked how the run was going, and the agent finally read the check.
 
 Why did a correct alert sit unread? Because reading it was nobody's job. Now the alerts get pushed to me.
 
